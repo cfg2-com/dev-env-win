@@ -1,0 +1,2 @@
+winget search databricks
+winget install Databricks.DatabricksCLI
